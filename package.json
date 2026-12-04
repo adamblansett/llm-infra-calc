@@ -1,0 +1,50 @@
+{
+  "name": "llm-infra-calc",
+  "version": "1.0.0",
+  "description": "Open LLM pricing/GPU registry, zero-dep CLI, and MCP server for VRAM + KV-cache sizing, API vs. self-hosted break-even, and PostgreSQL pgvector HNSW RAM estimation.",
+  "type": "module",
+  "main": "./src/calc.mjs",
+  "bin": {
+    "llm-infra-calc": "./bin/llm-infra-calc.mjs",
+    "llm-infra-calc-mcp": "./bin/llm-infra-calc-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "data",
+    "src",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/llm-infra-calc.mjs",
+    "mcp": "node bin/llm-infra-calc-mcp.mjs",
+    "check": "node --check bin/llm-infra-calc.mjs && node --check bin/llm-infra-calc-mcp.mjs && node --check src/calc.mjs && node --check src/mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamblansett/llm-infra-calc.git"
+  },
+  "keywords": [
+    "llm",
+    "vram",
+    "gpu",
+    "ollama",
+    "vllm",
+    "pgvector",
+    "rag",
+    "mcp",
+    "mcp-server",
+    "cli"
+  ],
+  "author": {
+    "name": "Adam Blansett",
+    "url": "https://adamblansett.com"
+  },
+  "license": "MIT",
+  "homepage": "https://adamblansett.com/tools/llm-gpu-calculator/",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

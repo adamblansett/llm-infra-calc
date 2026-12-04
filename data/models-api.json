@@ -1,0 +1,79 @@
+[
+  {
+    "id": "claude-sonnet-4-5",
+    "name": "Claude Sonnet 4.5",
+    "provider": "Anthropic",
+    "inputPerMillion": 3.0,
+    "outputPerMillion": 15.0,
+    "cachePerMillion": 0.3,
+    "typicalUse": "Complex reasoning, autonomous coding agents, document synthesis",
+    "selfHostAlternative": "Qwen 3 72B / Llama 4 Maverick (2x H100 80GB)",
+    "selfHostGpuCostMonthly": 2200
+  },
+  {
+    "id": "claude-haiku-4-5",
+    "name": "Claude Haiku 4.5",
+    "provider": "Anthropic",
+    "inputPerMillion": 1.0,
+    "outputPerMillion": 5.0,
+    "cachePerMillion": 0.1,
+    "typicalUse": "Fast structured extraction, customer support triage, tool routing",
+    "selfHostAlternative": "Qwen 3 32B / Llama 4 Scout (1x L40S 48GB)",
+    "selfHostGpuCostMonthly": 680
+  },
+  {
+    "id": "gpt-5",
+    "name": "GPT-5",
+    "provider": "OpenAI",
+    "inputPerMillion": 1.25,
+    "outputPerMillion": 10.0,
+    "cachePerMillion": 0.125,
+    "typicalUse": "Flagship multimodal reasoning, enterprise workflows, code generation",
+    "selfHostAlternative": "Llama 4 Maverick / DeepSeek V3.2 (2x H100 80GB)",
+    "selfHostGpuCostMonthly": 2200
+  },
+  {
+    "id": "gpt-5-mini",
+    "name": "GPT-5 mini",
+    "provider": "OpenAI",
+    "inputPerMillion": 0.25,
+    "outputPerMillion": 2.0,
+    "cachePerMillion": 0.025,
+    "typicalUse": "High-volume classification, summarization, schema extraction",
+    "selfHostAlternative": "Qwen 3 14B / Llama 3.3 8B (1x RTX 4090 / A10G)",
+    "selfHostGpuCostMonthly": 350
+  },
+  {
+    "id": "gemini-2-5-pro",
+    "name": "Gemini 2.5 Pro",
+    "provider": "Google Cloud",
+    "inputPerMillion": 1.25,
+    "outputPerMillion": 10.0,
+    "cachePerMillion": 0.3125,
+    "typicalUse": "Long-context repository, PDF, audio, and video analysis",
+    "selfHostAlternative": "Qwen 3 72B / DeepSeek V3.2 (2x H100 80GB)",
+    "selfHostGpuCostMonthly": 2200
+  },
+  {
+    "id": "gemini-2-5-flash",
+    "name": "Gemini 2.5 Flash",
+    "provider": "Google Cloud",
+    "inputPerMillion": 0.3,
+    "outputPerMillion": 2.5,
+    "cachePerMillion": 0.075,
+    "typicalUse": "Low-latency voice agents, high-throughput RAG, real-time chat",
+    "selfHostAlternative": "Qwen 3 14B / Llama 4 Scout (1x A10G / L40S)",
+    "selfHostGpuCostMonthly": 420
+  },
+  {
+    "id": "deepseek-v3-2",
+    "name": "DeepSeek V3.2",
+    "provider": "DeepSeek API",
+    "inputPerMillion": 0.28,
+    "outputPerMillion": 0.42,
+    "cachePerMillion": 0.028,
+    "typicalUse": "Cost-efficient general reasoning, batch pipelines, code workflows",
+    "selfHostAlternative": "DeepSeek V3.2 FP8 (4x H100 80GB)",
+    "selfHostGpuCostMonthly": 4400
+  }
+]

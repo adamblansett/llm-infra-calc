@@ -1,0 +1,60 @@
+[
+  {
+    "id": "llama-3-3-8b",
+    "name": "Llama 3.3 / 3.1 8B",
+    "paramsBillions": 8,
+    "kvBytesPerTokenPerLayer": 1024,
+    "numLayers": 32,
+    "notes": "Fast single-GPU model for classification, routing, and compact RAG."
+  },
+  {
+    "id": "qwen-3-14b",
+    "name": "Qwen 3 14B",
+    "paramsBillions": 14,
+    "kvBytesPerTokenPerLayer": 1280,
+    "numLayers": 40,
+    "notes": "Strong structured JSON and multilingual accuracy on a single 24GB GPU."
+  },
+  {
+    "id": "qwen-3-32b",
+    "name": "Qwen 3 32B",
+    "paramsBillions": 32,
+    "kvBytesPerTokenPerLayer": 1536,
+    "numLayers": 64,
+    "notes": "Sweet-spot production workhorse on a single L40S 48GB GPU."
+  },
+  {
+    "id": "llama-3-3-70b",
+    "name": "Llama 3.3 70B",
+    "paramsBillions": 70,
+    "kvBytesPerTokenPerLayer": 2048,
+    "numLayers": 80,
+    "notes": "High-accuracy reasoning and contract analysis across 1x-2x 80GB GPUs."
+  },
+  {
+    "id": "qwen-3-72b",
+    "name": "Qwen 3 72B",
+    "paramsBillions": 72,
+    "kvBytesPerTokenPerLayer": 2048,
+    "numLayers": 80,
+    "notes": "Enterprise-grade coding, RAG synthesis, and multilingual reasoning."
+  },
+  {
+    "id": "llama-4-scout-109b",
+    "name": "Llama 4 Scout (109B MoE)",
+    "paramsBillions": 109,
+    "activeParamsBillions": 17,
+    "kvBytesPerTokenPerLayer": 1536,
+    "numLayers": 48,
+    "notes": "17B active MoE architecture with fast decoding when weights fit in VRAM."
+  },
+  {
+    "id": "deepseek-v3-2-671b",
+    "name": "DeepSeek V3.2 / R1 (671B MoE)",
+    "paramsBillions": 671,
+    "activeParamsBillions": 37,
+    "kvBytesPerTokenPerLayer": 1024,
+    "numLayers": 61,
+    "notes": "Frontier open-weight reasoning requiring multi-GPU H100/H200 nodes."
+  }
+]
