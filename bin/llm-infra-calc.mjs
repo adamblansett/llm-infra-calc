@@ -12,7 +12,7 @@ const args = process.argv.slice(2);
 if (args.includes("--mcp")) {
   startMcpServer();
 } else if (args.length === 0 || args.includes("--help") || args.includes("-h")) {
-  console.log(`llm-infra-calc v1.0.0 — LLM GPU/VRAM, API Break-Even, and pgvector RAM CLI & MCP
+  console.log(`llm-infra-calc v1.1.0 — LLM GPU/VRAM, API Break-Even, and pgvector RAM CLI & MCP
 
 Commands:
   vram       --model <id> --quant <fp16|fp8|q6_k|q4_k_m> --context <tokens> --concurrency <n>
