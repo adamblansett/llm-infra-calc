@@ -62,9 +62,11 @@ test("calculateRagCost sizes HNSW RAM and compares pgvector vs managed", () => {
 
 test("listRegistry includes all presets", () => {
   const reg = listRegistry();
-  assert.equal(reg.apiModels.length, 7);
-  assert.equal(reg.openWeightModels.length, 7);
-  assert.equal(reg.gpuTiers.length, 8);
+  assert.equal(reg.apiModels.length, 8);
+  assert.equal(reg.openWeightModels.length, 8);
+  assert.equal(reg.gpuTiers.length, 11);
+  assert.ok(reg.gpuTiers.some((g) => g.name.includes("H200 (141 GB)")));
+  assert.ok(reg.gpuTiers.some((g) => g.name.includes("B200 (192 GB)")));
 });
 
 test("MCP stdio server serves initialize, tools/list, and all 4 calculation tools", async () => {
@@ -129,5 +131,5 @@ test("MCP stdio server serves initialize, tools/list, and all 4 calculation tool
   const rag = JSON.parse(responses[4].result.content[0].text);
   assert.equal(rag.corpus.docCount, 5000);
   const reg = JSON.parse(responses[5].result.content[0].text);
-  assert.equal(reg.apiModels.length, 7);
+  assert.equal(reg.apiModels.length, 8);
 });

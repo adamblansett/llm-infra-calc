@@ -75,5 +75,16 @@
     "typicalUse": "Cost-efficient general reasoning, batch pipelines, code workflows",
     "selfHostAlternative": "DeepSeek V3.2 FP8 (4x H100 80GB)",
     "selfHostGpuCostMonthly": 4400
+  },
+  {
+    "id": "claude-opus-4-5",
+    "name": "Claude Opus 4.5",
+    "provider": "Anthropic",
+    "inputPerMillion": 5.0,
+    "outputPerMillion": 25.0,
+    "cachePerMillion": 0.5,
+    "typicalUse": "Deep architecture synthesis, multi-repo refactors, complex code review",
+    "selfHostAlternative": "DeepSeek R1 / Qwen 3 Coder 480B (4x H200 / 8x H100)",
+    "selfHostGpuCostMonthly": 8600
   }
 ]

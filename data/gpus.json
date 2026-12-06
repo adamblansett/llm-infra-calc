@@ -30,9 +30,12 @@
     { "name": "1x RTX 5090 (32 GB)", "vramGb": 32, "monthlyCloudUsd": 460, "hardwarePurchaseUsd": 2900 },
     { "name": "1x NVIDIA L40S (48 GB)", "vramGb": 48, "monthlyCloudUsd": 680, "hardwarePurchaseUsd": 8800 },
     { "name": "1x NVIDIA A100 / H100 (80 GB)", "vramGb": 80, "monthlyCloudUsd": 1250, "hardwarePurchaseUsd": 26000 },
+    { "name": "1x NVIDIA H200 (141 GB)", "vramGb": 141, "monthlyCloudUsd": 1850, "hardwarePurchaseUsd": 38000 },
     { "name": "2x NVIDIA H100 (160 GB)", "vramGb": 160, "monthlyCloudUsd": 2200, "hardwarePurchaseUsd": 54000 },
+    { "name": "1x NVIDIA B200 (192 GB)", "vramGb": 192, "monthlyCloudUsd": 2650, "hardwarePurchaseUsd": 48000 },
     { "name": "4x NVIDIA H100 (320 GB)", "vramGb": 320, "monthlyCloudUsd": 4400, "hardwarePurchaseUsd": 112000 },
     { "name": "8x NVIDIA H100 (640 GB)", "vramGb": 640, "monthlyCloudUsd": 8600, "hardwarePurchaseUsd": 230000 },
-    { "name": "8x NVIDIA H200 (1,128 GB)", "vramGb": 1128, "monthlyCloudUsd": 13500, "hardwarePurchaseUsd": 310000 }
+    { "name": "8x NVIDIA H200 (1,128 GB)", "vramGb": 1128, "monthlyCloudUsd": 13500, "hardwarePurchaseUsd": 310000 },
+    { "name": "8x NVIDIA B200 (1,536 GB)", "vramGb": 1536, "monthlyCloudUsd": 19500, "hardwarePurchaseUsd": 410000 }
   ]
 }

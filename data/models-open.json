@@ -56,5 +56,14 @@
     "kvBytesPerTokenPerLayer": 1024,
     "numLayers": 61,
     "notes": "Frontier open-weight reasoning requiring multi-GPU H100/H200 nodes."
+  },
+  {
+    "id": "qwen-3-coder-480b",
+    "name": "Qwen 3 Coder (480B MoE)",
+    "paramsBillions": 480,
+    "activeParamsBillions": 35,
+    "kvBytesPerTokenPerLayer": 1024,
+    "numLayers": 62,
+    "notes": "Agentic coding MoE model tuned for H200 / B200 multi-GPU clusters."
   }
 ]

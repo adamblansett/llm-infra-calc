@@ -1,6 +1,6 @@
 {
   "name": "@adamblansett/llm-infra-calc",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publishConfig": {
     "access": "public"
   },
@@ -8,8 +8,8 @@
   "type": "module",
   "main": "./src/calc.mjs",
   "bin": {
-    "llm-infra-calc": "./bin/llm-infra-calc.mjs",
-    "llm-infra-calc-mcp": "./bin/llm-infra-calc-mcp.mjs"
+    "llm-infra-calc": "bin/llm-infra-calc.mjs",
+    "llm-infra-calc-mcp": "bin/llm-infra-calc-mcp.mjs"
   },
   "files": [
     "bin",
