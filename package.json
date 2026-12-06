@@ -1,6 +1,9 @@
 {
-  "name": "llm-infra-calc",
+  "name": "@adamblansett/llm-infra-calc",
   "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Open LLM pricing/GPU registry, zero-dep CLI, and MCP server for VRAM + KV-cache sizing, API vs. self-hosted break-even, and PostgreSQL pgvector HNSW RAM estimation.",
   "type": "module",
   "main": "./src/calc.mjs",
