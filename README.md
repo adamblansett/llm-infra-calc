@@ -2,6 +2,10 @@
 
 # llm-infra-calc
 
+[![npm version](https://img.shields.io/npm/v/@adamblansett/llm-infra-calc.svg)](https://www.npmjs.com/package/@adamblansett/llm-infra-calc)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.adamblansett/llm-infra-calc)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Open LLM pricing/GPU registry, zero-dependency CLI, and MCP server for VRAM + KV-cache sizing, cloud API vs. self-hosted break-even, and PostgreSQL `pgvector` HNSW RAM estimation.**
 
 Back-of-the-envelope math is built on transparent JSON presets in [`data/`](data/) so your terminal, coding agents, and PRs stay in sync with real hardware and frontier API pricing.
