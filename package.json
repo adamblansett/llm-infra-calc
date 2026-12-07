@@ -1,6 +1,7 @@
 {
   "name": "@adamblansett/llm-infra-calc",
   "version": "1.1.0",
+  "mcpName": "io.github.adamblansett/llm-infra-calc",
   "publishConfig": {
     "access": "public"
   },
@@ -17,6 +18,7 @@
     "src",
     "assets",
     "smithery.yaml",
+    "server.json",
     "README.md",
     "LICENSE"
   ],
