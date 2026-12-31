@@ -10,6 +10,9 @@
 
 Back-of-the-envelope math is built on transparent JSON presets in [`data/`](data/) so your terminal, coding agents, and PRs stay in sync with real hardware and frontier API pricing.
 
+> **Important Estimation Disclaimer (Not Vendor Quotes or Financial Advice):**
+> Pricing, GPU VRAM, KV-cache, `pgvector` RAM, and API break-even outputs produced by `llm-infra-calc` are **engineering estimates** provided **"as is"**, without warranty of any kind, under the MIT License. They **do not constitute vendor quotes, capacity guarantees, or financial advice**; confirm live pricing and benchmark workloads directly before procurement.
+
 ---
 
 ## Quick CLI Usage (Zero Install)
