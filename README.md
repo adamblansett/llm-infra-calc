@@ -10,8 +10,9 @@
 
 Back-of-the-envelope math is built on transparent JSON presets in [`data/`](data/) so your terminal, coding agents, and PRs stay in sync with real hardware and frontier API pricing.
 
-> **Important Estimation Disclaimer (Not Vendor Quotes or Financial Advice):**
-> Pricing, GPU VRAM, KV-cache, `pgvector` RAM, and API break-even outputs produced by `llm-infra-calc` are **engineering estimates** provided **"as is"**, without warranty of any kind, under the MIT License. They **do not constitute vendor quotes, capacity guarantees, or financial advice**; confirm live pricing and benchmark workloads directly before procurement.
+> **Important Financial & Estimation Disclaimer (Not Vendor Quotes, Financial, or Investment Advice):**
+> Pricing, GPU VRAM, KV-cache, `pgvector` RAM, and API break-even outputs produced by `llm-infra-calc` are **engineering estimates** and **do not constitute vendor quotes, capacity guarantees, financial advice, or investment advice**. **Automated tools and AI can make mistakes**—estimates may be inaccurate or outdated; confirm live vendor pricing and benchmark workloads directly before budgeting or procurement.
+> **No Warranty & Limitation of Liability:** Use at your own risk. This software is provided **"as is"**, without warranty of any kind, under the MIT License. Neither the author nor any contributors shall be held liable for any direct, indirect, incidental, consequential, financial, or other damages, losses, penalties, or decisions arising from the use of or reliance on this software or its outputs.
 
 ---
 
